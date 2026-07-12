@@ -31,6 +31,8 @@ Kalkulasi & Visualisasi: Setelah wajah terdeteksi, sistem mengunci data indeks w
 ## 4. Tampilan Hasil (Persiapan Mini Expo)
 Aplikasi ini menampilkan jendela interaktif yang langsung memetakan wajah beserta status deteksinya secara real-time:
 
+![Tampilan Hasil Aplikasi](60f8eb2a-f850-4952-927b-a42179b4fc8f.jpg)
+
 Deteksi Wajah Otomatis: Aplikasi akan memunculkan kotak pembungkus wajah secara pas begitu wajah berada di depan kamera.
 
 Informasi Interaktif: Di atas kotak wajah akan langsung muncul teks: Tingkat Ganteng: XX% dan Mirip Cowo: [Negara].
